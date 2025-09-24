@@ -1,0 +1,90 @@
+/* General Body Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Login Box */
+.login-box {
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 0px 10px gray;
+}
+
+input {
+    margin: 10px 0;
+    padding: 10px;
+    width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: navy;
+    color: white;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover {
+    background: darkblue;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+    background: navy;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    color: yellow;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.navbar a:hover {
+    color: white;
+}
+
+/* Content */
+.content {
+    padding: 20px;
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 8px gray;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+th {
+    background: navy;
+    color: white;
+}
+.center {
+    text-align: center;
+    margin-top: 20px;
+}
